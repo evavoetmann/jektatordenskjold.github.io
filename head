@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jekta Tordenskjold</title>
+  <style>
+    :root {
+      --wood-brown: #8b6b3f;
+      --dark-green: #2f4f4f;
+      --light-cream: #f6f3ee;
+      --navy-blue: #1b3a4b;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--light-cream);
+      color: #222;
+    }
+
+    header {
+      background-color: var(--dark-green);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('https://images.unsplash.com/photo-1508264165352-258859e62245?auto=format&fit=crop&w=1400&q=60') center/cover;
+      height: 70vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+    }
+
+    .hero .buttons {
+      margin-top: 2rem;
+    }
+
+    .hero button {
+      background-color: var(--wood-brown);
+      color: white;
+      border: none;
+      padding: 0.8rem 1.6rem;
+      margin: 0 0.5rem;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .hero button:hover {
+      background-color: var(--dark-green);
+    }
+
+    .about {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about h3 {
+      color: var(--dark-green);
+      font-size: 1.8rem;
+    }
+
+    .about p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-top: 1rem;
+    }
+
+    footer {
+      background-color: var(--navy-blue);
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    footer a {
+      color: #bcd4e6;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jekta Tordenskjold</h1>
+    <nav>
+      <a href="#">Om Skibet</a>
+      <a href="#">Booking</a>
+      <a href="#">Sponsorer</a>
+      <a href="#">Kontakt</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Velkommen ombord på Jekta Tordenskjold</h2>
+    <p>Et levende stykke norsk og søfartshistorie — bevaret, sejlklar og åben for foreninger, institutioner og alle, der vil opleve havet på ægte vis.</p>
+    <div class="buttons">
+      <button>Book en sejltur</button>
+      <button>Bliv sponsor</button>
+    </div>
+  </section>
+
+  <section class="about">
+    <h3>Om Jekta Tordenskjold</h3>
+    <p>
+      Jekta Tordenskjold er et traditionsrigt træskib, bygget og vedligeholdt med kærlighed til søfartens håndværk.
+      Vores mål er at skabe oplevelser for børn, unge og voksne gennem sejlads, formidling og fællesskab på havet.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jekta Tordenskjold | <a href="#">Kontakt os</a> | <a href="#">Facebook</a></p>
+  </footer>
+</body>
+</html>
